@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Model files (large binary checkpoints)
+qa_project/model_output/*.pt
+qa_project/model_output/*.pth
+
+# Data
+qa_project/data/
+qa_project/ws.dat
+
+# Evaluation outputs
+qa_project/eval_*.txt
+
+# Office files
+*.docx
+*.rar
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
